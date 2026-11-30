@@ -1,22 +1,25 @@
 {
   "name": "abia-cleancity",
   "version": "1.0.0",
-  "description": "A web-based cleaning service platform for booking and managing professional cleaning services.",
+  "description": "A full-stack waste management platform with role-based access control, landlord and tenant reporting, user dashboards, and administrative report management.",
   "main": "index.html",
   "scripts": {
-    "test": "echo \"No automated tests configured yet\""
+    "test": "npm --prefix backend test"
   },
   "repository": {
     "type": "git",
     "url": "https://github.com/Ucokike18/AbiaCleancity-App.git"
   },
   "keywords": [
-    "cleaning-service",
-    "booking-platform",
-    "cleaning-management",
-    "web-application",
+    "waste-management",
+    "waste-reporting",
+    "full-stack",
     "javascript",
-    "nodejs"
+    "nodejs",
+    "express",
+    "mongodb",
+    "rest-api",
+    "role-based-access-control"
   ],
   "author": "Uchenna Okike",
   "license": "ISC",

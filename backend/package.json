@@ -1,7 +1,7 @@
 {
   "name": "abia-cleancity-backend",
   "version": "1.0.0",
-  "description": "Backend API for the AbiaCleanCity cleaning service platform.",
+  "description": "REST API for the AbiaCleanCity waste management platform.",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
