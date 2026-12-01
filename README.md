@@ -230,7 +230,13 @@ Configure the frontend origin to match the `FRONTEND_URL` environment variable i
 
 The backend uses Node.js's built-in test runner and Supertest for API testing.
 
-From the `backend` directory:
+From the project root, run:
+
+```bash
+npm test
+```
+
+Alternatively, from the `backend` directory:
 
 ```bash
 npm test
