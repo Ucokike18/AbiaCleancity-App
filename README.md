@@ -261,6 +261,23 @@ The performance tests used isolated test data and a dedicated test database.
 
 These results demonstrate successful execution under the tested conditions. They should not be interpreted as a guarantee of production-scale capacity or the results of a sustained public load test.
 
+
+### Phase 7 Testing Utilities
+
+The repository includes additional scripts for investigating backend performance, database queries, report pagination, and HTTP request behaviour.
+
+Key utilities include:
+
+- Administrative HTTP benchmarking and pagination diagnostics.
+- Mixed API workload testing.
+- Database query and index diagnostics.
+- Test-data generation for controlled performance testing.
+- A dedicated local test server.
+
+**Database safety:** The Phase 7 data-generation, benchmarking, and index-management scripts explicitly target the `abia_clean_city_phase7_test` database and include database-name checks. Run database-related utilities only with an appropriately isolated test database. Never point these scripts at a production database.
+
+These utilities support development diagnostics and performance validation. They are not required to run the main application or its standard automated test suite.
+
 ## Security Measures
 
 The backend implements several security measures:
