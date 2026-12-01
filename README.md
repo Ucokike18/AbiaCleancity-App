@@ -106,19 +106,19 @@ AbiaCleanCity uses a frontend/backend architecture.
 
 ### Main API Routes
 
-| API Endpoint | Purpose |
-|---|---|
-| `POST /api/users/register` | Register a user |
-| `POST /api/users/login` | Authenticate a user |
-| `GET /api/users/profile` | Retrieve the authenticated user's profile |
-| `PUT /api/users/profile` | Update the authenticated user's profile |
-| `GET /api/users/admin/users` | Retrieve administrative user records |
-| `POST /api/reports/` | Submit a waste report |
-| `GET /api/reports/my` | Retrieve the authenticated user's reports |
-| `GET /api/reports/admin` | Retrieve administrative reports |
-| `GET /api/payments/admin` | Retrieve payment records |
-| `GET /api/payments/admin/summary` | Retrieve payment statistics |
-| `GET /api/health` | Check backend and database health |
+| API Endpoint | Purpose | Access |
+|---|---|---|
+| `POST /api/users/register` | Register a user | Public |
+| `POST /api/users/login` | Authenticate a user | Public |
+| `GET /api/users/profile` | Retrieve the authenticated user's profile | Authenticated |
+| `PUT /api/users/profile` | Update the authenticated user's profile | Landlord / Tenant |
+| `GET /api/users/admin/users` | Retrieve administrative user records | Admin |
+| `POST /api/reports/` | Submit a waste report | Landlord / Tenant |
+| `GET /api/reports/my` | Retrieve the authenticated user's reports | Landlord / Tenant |
+| `GET /api/reports/admin` | Retrieve administrative reports | Admin |
+| `GET /api/payments/admin` | Retrieve payment records | Admin |
+| `GET /api/payments/admin/summary` | Retrieve payment statistics | Admin |
+| `GET /api/health` | Check backend and database health | Public |
 
 ## Project Structure
 
